@@ -8,10 +8,10 @@
 
 社区致力于但不限于以下自由软件的推广：
 
-[eMule][]  
-[BitTorrent][BT]  
-[Aria2][]  
-[Rclone][]  
+- [eMule][]
+- [BitTorrent][BT]
+- [Aria2][]
+- [Rclone][]
 
 ## 软件工具
 
@@ -31,21 +31,21 @@ https://github.com/irwir/eMule/releases/
 
 #### 电骡常见问题
 
-连不上服务器的骡友请看 [连接服务器](./conn.md)
+连不上服务器的骡友请看 [连接服务器](./conn)
 
-连不上 Kad 的骡友请看 [连接Kad](./kad.md)
+连不上 Kad 的骡友请看 [连接Kad](./kad)
 
-Low ID 请看 [获得HighID](./hiid.md)
+Low ID 请看 [获得HighID](./hiid)
 
-[config目录的位置](./conf.md)
+[config目录在哪](./conf)
 
-[电骡和电驴的区别](./diff.md)
+[电骡和电驴的区别](./diff)
 
 #### 其它电骡相关
 
-[eMule IPv6](./ipv6.md)
+[eMule IPv6](./ipv6)
 
-[Debian命令行运行amule](./amule.md)
+[Debian命令行运行amule](./amule)
 
 [OpenWRT跑电骡教程](https://telegra.ph/%E5%9C%A8-OpenWRT-%E4%B8%8A%E4%BD%BF%E7%94%A8-aMule-04-01)
 
@@ -53,28 +53,26 @@ Low ID 请看 [获得HighID](./hiid.md)
 
 友情提示： BT官方网站是 [bittorrent.org][BT]，不是 .com，别走错了。官方站只涉及BT协议，没有软件。
 
-[快速共享](./btshare.md)
+[快速共享](./btshare)
 
-[Debian云主机跑BT](./transmission.md)
+[Debian云主机跑BT](./transmission)
 
-[BT杂谈](./misc.md)
+[BT杂谈](./misc)
 
 
 ### 其它分享与传输工具
 
-[Aria2, Rclone 等](./others.md)
+[Aria2, Rclone 等](./others)
 
 ## 交流平台
 
-[即时消息](./im.md)
+[即时消息](./im)
 
-[文档发布](https://telegra.ph/emule-cn-03-30)
+[文档发布](./pub)
 
 ## P2P 共享简介
 
-简述P2P共享的概念，发展的几个阶段，基本原理： [P2P 共享简介](./p2p.md)
-
-
+简述P2P共享的概念，发展的几个阶段，基本原理： [P2P共享简介](./p2p)
 
 [eMule]: https://emule-project.net/home/perl/general.cgi?l=42
 [BT]: https://www.bittorrent.org/
