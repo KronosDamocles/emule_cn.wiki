@@ -47,6 +47,8 @@ Low ID 请看 [获得HighID](./hiid)
 
 [Debian命令行运行amule](./amule)
 
+[远程访问amuleweb](./amuleweb)
+
 [OpenWRT跑电骡教程](https://telegra.ph/%E5%9C%A8-OpenWRT-%E4%B8%8A%E4%BD%BF%E7%94%A8-aMule-04-01)
 
 ### BitTorrent
