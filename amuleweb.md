@@ -5,7 +5,7 @@ amuleweb 是 amule 自带的远程操控工具，它既是amule客户端，又�
 
     浏览器 --> amuleweb --> amuled
 
-关于 amuled 的架设请看 [Debian命令行跑amule](./amule.md)
+关于 amuled 的架设请看 [Debian命令行跑amule](./amule)
 
 **警告**：amuleweb 对通信内容没有加密，用户名、密码、共享内容等都是明文发送的，所以仅适合在本地局域网内使用。
 如果需要跨 Internet 使用，需要用其它网页服务器提供安全连接并反向代理amuleweb流量。
